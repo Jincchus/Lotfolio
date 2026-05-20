@@ -1,0 +1,6 @@
+ignore/
+lotfolio_web/
+lotfolio_api/
+.env
+.env.local
+.claude/
